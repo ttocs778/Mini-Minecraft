@@ -4,7 +4,7 @@ A Minecraft-style world in C++ and OpenGL that keeps generating as you walk. It 
 
 **[Full write-up with videos](https://scott-tang.com/portfolio/mini-minecraft)**
 
-This was a team project for CIS 5600 at Penn. Source code is available on request.
+This was a team project for CIS 5600 at Penn.
 
 ![Sunset in our world](images/cover.jpg)
 
@@ -39,3 +39,8 @@ This was a team project for CIS 5600 at Penn. Source code is available on reques
 ## Built with
 
 C++, OpenGL, GLSL, Qt 6
+
+The code is in `assignment_package`. Open `miniMinecraft.pro` in Qt Creator to build it. The textures aren't included, and the build needs these two files in a `textures` folder next to `assignment_package`:
+
+- `minecraft_textures_all.png`: block texture atlas, 16 × 16 tiles
+- `steve_simple.png`: player skin

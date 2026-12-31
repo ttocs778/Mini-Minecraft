@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="textures/minecraft_textures_all.png">../textures/minecraft_textures_all.png</file>
+        <file alias="textures/steve_simple.png">../textures/steve_simple.png</file>
+    </qresource>
+</RCC>
