@@ -2,6 +2,8 @@
 
 A Minecraft-style world in C++ and OpenGL that keeps generating as you walk. It has six biomes, mountains, caves, water, and a day/night cycle.
 
+**[Full write-up with videos](https://scott-tang.com/portfolio/mini-minecraft)**
+
 This was a team project for CIS 5600 at Penn. Source code is available on request.
 
 ![Sunset in our world](images/cover.jpg)
